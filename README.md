@@ -12,8 +12,13 @@ docs/
   requirements/
     functional.md
     non-functional.md
+    infrastructure.md          ← AWS infra requirements (IaC-only)
+    accounts-and-roles.md      ← operator + end-user RBAC, phased
   design/
-    architecture.md
+    architecture.md            ← app architecture
+    aws-architecture.md        ← AWS service picks + CDK stack layout
+    provisioning-bootstrap.md  ← one-time human bootstrap steps
+    cicd-pipeline.md           ← steady-state GitHub Actions pipeline
 .claude/skills/                ← invocable skills (refine-requirements,
                                   poc-build, software-dev, self-improve)
 ```
