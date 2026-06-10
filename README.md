@@ -9,6 +9,9 @@ relationship analysis between any two profiles.
 ```
 AGENTS.md                      ← rules for AI contributors (read first)
 docs/
+  DESIGN.md                    ← feature catalog (living, F-IDs)
+  PLAN.md                      ← MVP 0–5 phased plan + validation
+  TASKS.md                     ← actionable tasks (T-IDs) per MVP
   requirements/
     functional.md
     non-functional.md
@@ -16,6 +19,7 @@ docs/
     accounts-and-roles.md      ← operator + end-user RBAC, phased
   design/
     architecture.md            ← app architecture
+    astrology-engine.md        ← Swiss Ephemeris / BaZi lib selection
     aws-architecture.md        ← AWS service picks + CDK stack layout
     provisioning-bootstrap.md  ← one-time human bootstrap steps
     cicd-pipeline.md           ← steady-state GitHub Actions pipeline
