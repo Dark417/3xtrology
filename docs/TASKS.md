@@ -17,8 +17,9 @@
 
 | T-ID | Task | F-IDs | Status |
 |---|---|---|---|
-| T-001 | Decide astrology library (pyswisseph vs hosted API) — see `docs/design/astrology-engine.md` and record decision | F-20 | TODO |
-| T-002 | Decide BaZi library (lunar-python vs sxtwl vs custom) — record decision | F-40 | TODO |
+| T-001 | ~~Decide astrology library~~ → **pyswisseph approved** (see `docs/design/astrology-engine.md`) | F-20 | DONE |
+| T-002 | ~~Decide BaZi library~~ → **lunar-python approved** | F-40 | DONE |
+| T-009 | Purchase Swiss Ephemeris Professional License + legal review of SaaS tier — **MVP-2 launch blocker** | F-20 | BLOCKED (due before MVP 2) |
 | T-003 | Scaffold Python backend (FastAPI) project structure under `backend/` | — | TODO |
 | T-004 | Scaffold frontend (React + Vite) project under `frontend/` | — | TODO |
 | T-005 | Set up SQLite with a migration tool (alembic) | — | TODO |

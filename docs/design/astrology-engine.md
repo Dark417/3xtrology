@@ -1,6 +1,7 @@
 # Astrology Engine — Source Selection
 
-> Status: **DRAFT — recommendation, awaiting decision (T-001, T-002)**
+> Status: **APPROVED (2026-06-10)** — Western = Swiss Ephemeris
+> (`pyswisseph`); BaZi = `lunar-python`. T-001 / T-002 unblocked.
 > This is the single most consequential technical choice in the project.
 > Every chart we ever render derives from whatever we pick here.
 
@@ -116,11 +117,48 @@ the network or the DB. Caching at the report layer, not here.
 
 ---
 
-## Decision required
+## License restrictions (read before launch)
 
-Before T-010 / T-020 can start:
+### Swiss Ephemeris — dual-licensed, pick one
 
-1. Approve **Swiss Ephemeris (pyswisseph)** for Western? (Yes / hosted-API instead / other)
-2. Approve **lunar-python** for BaZi? (Yes / other)
-3. Acknowledge the Astrodienst commercial-license action item before
-   MVP 2 launch.
+**Option A — AGPL v3 (free):** GPL **plus Section 13**. Normal GPL only
+triggers copyleft on *distribution*; AGPL also triggers on **network
+use**. Running pyswisseph behind our web API counts. Consequence: we
+would have to release the **entire backend source** (business logic,
+`ref_*` tables, AI prompts — everything that links to the ephemeris)
+under AGPL. Anyone could clone the app. **Non-starter for a commercial
+SaaS.**
+
+**Option B — Swiss Ephemeris Professional License (paid):** removes the
+copyleft obligation; source stays closed. Key terms (verify current
+figures with Astrodienst at purchase — these are from memory and
+change):
+- Historically a **one-time fee** (~CHF/€ 750 per license tier), not a
+  subscription or per-call cost.
+- Tier may be per-developer or per-product — confirm which covers a
+  multi-tenant SaaS across dev/staging/prod.
+- May **not redistribute** the ephemeris data files or the library as a
+  standalone product (use inside our app only; can't resell it).
+- Attribution to Astrodienst typically still required in credits.
+
+**Timeline impact:**
+- MVP 0 / MVP 1 (private dev, not publicly served): AGPL is fine — the
+  network-use trigger hasn't fired.
+- **MVP 2 (first public users): Professional License REQUIRED, or we
+  must open-source everything.** → Tracked as a hard launch blocker
+  (see PLAN.md MVP 2 prerequisites).
+
+> ⚠️ Not legal advice. Before MVP 2: get a current Astrodienst quote and
+> have counsel confirm the tier fits a multi-tenant SaaS.
+
+### lunar-python — MIT
+
+No copyleft. Free for commercial closed-source use. Only obligation:
+retain the copyright + permission notice. No launch blocker.
+
+## Decisions (resolved)
+
+1. ✅ **Swiss Ephemeris (pyswisseph)** approved for Western.
+2. ✅ **lunar-python** approved for BaZi.
+3. ✅ Astrodienst Professional License acknowledged as an **MVP-2 hard
+   launch blocker** — purchase + legal review before first public user.

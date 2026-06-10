@@ -177,7 +177,7 @@ reading + chat-screenshot insight.
 |---|---|
 | 0 | Astrology library decision (see `docs/design/astrology-engine.md`) |
 | 1 | MVP 0 validation passed + AWS account + domain |
-| 2 | MVP 1 stable for ≥ 1 week; Bedrock access for chosen Claude model |
+| 2 | MVP 1 stable for ≥ 1 week; Bedrock access for chosen Claude model; **Swiss Ephemeris Professional License purchased + legal-reviewed (T-009)** |
 | 3 | MVP 2 with ≥ 5 active beta users |
 | 4 | Product-market signal from MVP 3 |
 | 5 | Revenue + headcount to justify operational load |
